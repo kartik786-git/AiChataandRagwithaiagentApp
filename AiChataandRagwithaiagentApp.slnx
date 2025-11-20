@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="AiChataandRagwithaiagentApp/AiChataandRagwithaiagentApp.AppHost/AiChataandRagwithaiagentApp.AppHost.csproj" />
+  <Project Path="AiChataandRagwithaiagentApp/AiChataandRagwithaiagentApp.ServiceDefaults/AiChataandRagwithaiagentApp.ServiceDefaults.csproj" />
+  <Project Path="AiChataandRagwithaiagentApp/AiChataandRagwithaiagentApp.Web/AiChataandRagwithaiagentApp.Web.csproj" />
+</Solution>
